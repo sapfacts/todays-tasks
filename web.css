@@ -1,0 +1,2 @@
+/* Today's Tasks — web version: respect the phone's notch and gesture bar when added to the home screen. */
+:root { --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px); }
